@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/5755d5be94ce4959b3442fde2d015dbf/artifacts
+end_time: 1762848399202
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 5755d5be94ce4959b3442fde2d015dbf
+run_name: skittish-moose-808
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848399081
+status: 3
+tags: []
+user_id: manis

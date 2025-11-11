@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/58db9c97e86e445c9689553ef5f2c3d7/artifacts
+end_time: 1762848981606
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 58db9c97e86e445c9689553ef5f2c3d7
+run_name: delightful-snail-780
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848981440
+status: 3
+tags: []
+user_id: manis

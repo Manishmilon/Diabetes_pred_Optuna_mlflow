@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/52b7750a09dd4e48b4bb7d6aac9facb1/artifacts
+end_time: 1762848156201
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 52b7750a09dd4e48b4bb7d6aac9facb1
+run_name: merciful-rat-401
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848156057
+status: 3
+tags: []
+user_id: manis

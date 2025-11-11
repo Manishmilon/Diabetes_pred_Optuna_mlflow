@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/7384f09eea014f468c80e806abcf753a/artifacts
+end_time: 1762848399894
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 7384f09eea014f468c80e806abcf753a
+run_name: stylish-mole-958
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848399751
+status: 3
+tags: []
+user_id: manis

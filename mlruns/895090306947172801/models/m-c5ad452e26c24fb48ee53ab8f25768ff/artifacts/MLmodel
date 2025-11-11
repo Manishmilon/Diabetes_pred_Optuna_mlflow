@@ -1,0 +1,22 @@
+artifact_path: file:C:/MLops_projects/ML_ops_healthcare/mlruns/895090306947172801/models/m-c5ad452e26c24fb48ee53ab8f25768ff/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-c5ad452e26c24fb48ee53ab8f25768ff
+model_size_bytes: 315769
+model_uuid: m-c5ad452e26c24fb48ee53ab8f25768ff
+prompts: null
+run_id: 27a9334be685495b884509fa769248ee
+utc_time_created: '2025-11-10 15:52:49.100213'

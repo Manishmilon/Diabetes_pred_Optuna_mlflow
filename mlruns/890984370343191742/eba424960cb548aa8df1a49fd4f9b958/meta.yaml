@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/eba424960cb548aa8df1a49fd4f9b958/artifacts
+end_time: 1762847377312
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: eba424960cb548aa8df1a49fd4f9b958
+run_name: mercurial-calf-429
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762847377151
+status: 3
+tags: []
+user_id: manis

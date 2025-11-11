@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/895090306947172801/c95e10bb639a4545ba74a960fc6c985d/artifacts
+end_time: 1762848226401
+entry_point_name: ''
+experiment_id: '895090306947172801'
+lifecycle_stage: active
+run_id: c95e10bb639a4545ba74a960fc6c985d
+run_name: spiffy-bird-291
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848222285
+status: 3
+tags: []
+user_id: manis

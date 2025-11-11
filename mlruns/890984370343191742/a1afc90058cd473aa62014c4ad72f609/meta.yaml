@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/a1afc90058cd473aa62014c4ad72f609/artifacts
+end_time: 1762847377130
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: a1afc90058cd473aa62014c4ad72f609
+run_name: traveling-fish-422
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762847377013
+status: 3
+tags: []
+user_id: manis

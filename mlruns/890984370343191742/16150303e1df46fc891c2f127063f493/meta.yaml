@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/16150303e1df46fc891c2f127063f493/artifacts
+end_time: 1762847376182
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 16150303e1df46fc891c2f127063f493
+run_name: bustling-mink-1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762847375940
+status: 3
+tags: []
+user_id: manis

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/c0c04fafd8f14972adc7a05bb3005948/artifacts
+end_time: 1762848398657
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: c0c04fafd8f14972adc7a05bb3005948
+run_name: capricious-cat-359
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848398554
+status: 3
+tags: []
+user_id: manis

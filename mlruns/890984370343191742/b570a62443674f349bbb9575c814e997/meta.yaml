@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/b570a62443674f349bbb9575c814e997/artifacts
+end_time: 1762848156475
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: b570a62443674f349bbb9575c814e997
+run_name: sassy-mole-709
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848156375
+status: 3
+tags: []
+user_id: manis

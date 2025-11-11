@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/e87bfb31f7bf4f77af5a83a07eff7755/artifacts
+end_time: 1762848398533
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: e87bfb31f7bf4f77af5a83a07eff7755
+run_name: puzzled-lark-535
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848398415
+status: 3
+tags: []
+user_id: manis

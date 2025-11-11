@@ -1,0 +1,6 @@
+artifact_location: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742
+creation_time: 1762847374901
+experiment_id: '890984370343191742'
+last_update_time: 1762847374901
+lifecycle_stage: active
+name: mlops_healthcare_optuna

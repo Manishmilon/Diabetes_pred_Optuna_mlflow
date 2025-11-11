@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/c611b59281024873828114d2b2eba5e8/artifacts
+end_time: 1762848399061
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: c611b59281024873828114d2b2eba5e8
+run_name: peaceful-jay-267
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848398870
+status: 3
+tags: []
+user_id: manis

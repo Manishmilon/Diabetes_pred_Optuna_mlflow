@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/f0df83d712bb4f5589afcd855be47f6a/artifacts
+end_time: 1762848157239
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: f0df83d712bb4f5589afcd855be47f6a
+run_name: languid-rook-5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848157132
+status: 3
+tags: []
+user_id: manis

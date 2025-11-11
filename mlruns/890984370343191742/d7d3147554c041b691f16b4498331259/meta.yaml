@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/d7d3147554c041b691f16b4498331259/artifacts
+end_time: 1762848982376
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: d7d3147554c041b691f16b4498331259
+run_name: thundering-cow-721
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848982264
+status: 3
+tags: []
+user_id: manis

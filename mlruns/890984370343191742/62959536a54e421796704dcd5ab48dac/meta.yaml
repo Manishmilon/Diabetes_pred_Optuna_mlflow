@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/62959536a54e421796704dcd5ab48dac/artifacts
+end_time: 1762848982677
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 62959536a54e421796704dcd5ab48dac
+run_name: nervous-zebra-165
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848982527
+status: 3
+tags: []
+user_id: manis

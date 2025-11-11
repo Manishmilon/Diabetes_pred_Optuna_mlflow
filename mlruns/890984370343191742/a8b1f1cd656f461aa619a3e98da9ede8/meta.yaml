@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/a8b1f1cd656f461aa619a3e98da9ede8/artifacts
+end_time: 1762847375590
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: a8b1f1cd656f461aa619a3e98da9ede8
+run_name: victorious-chimp-620
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762847375343
+status: 3
+tags: []
+user_id: manis

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/97dbebc1cd4748a88703f68b8a4613eb/artifacts
+end_time: 1762848156606
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 97dbebc1cd4748a88703f68b8a4613eb
+run_name: gaudy-lark-394
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848156493
+status: 3
+tags: []
+user_id: manis

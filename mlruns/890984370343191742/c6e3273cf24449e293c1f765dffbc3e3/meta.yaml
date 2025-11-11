@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/c6e3273cf24449e293c1f765dffbc3e3/artifacts
+end_time: 1762848157110
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: c6e3273cf24449e293c1f765dffbc3e3
+run_name: wise-hog-487
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848156942
+status: 3
+tags: []
+user_id: manis

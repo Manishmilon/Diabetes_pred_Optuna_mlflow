@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/3dfe315764ca4c83a4d870b693f02f3c/artifacts
+end_time: 1762848157578
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 3dfe315764ca4c83a4d870b693f02f3c
+run_name: worried-foal-269
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848157422
+status: 3
+tags: []
+user_id: manis

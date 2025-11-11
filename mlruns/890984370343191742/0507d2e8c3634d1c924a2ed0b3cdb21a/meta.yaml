@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/0507d2e8c3634d1c924a2ed0b3cdb21a/artifacts
+end_time: 1762848981227
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 0507d2e8c3634d1c924a2ed0b3cdb21a
+run_name: rogue-yak-327
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848981061
+status: 3
+tags: []
+user_id: manis

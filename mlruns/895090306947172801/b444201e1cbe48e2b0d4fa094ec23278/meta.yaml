@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/895090306947172801/b444201e1cbe48e2b0d4fa094ec23278/artifacts
+end_time: 1762849002080
+entry_point_name: ''
+experiment_id: '895090306947172801'
+lifecycle_stage: active
+run_id: b444201e1cbe48e2b0d4fa094ec23278
+run_name: valuable-dolphin-890
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848997320
+status: 3
+tags: []
+user_id: manis

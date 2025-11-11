@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/49e8f14c92c04b4a9452664ea51d2a46/artifacts
+end_time: 1762847376780
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 49e8f14c92c04b4a9452664ea51d2a46
+run_name: serious-pug-173
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762847376569
+status: 3
+tags: []
+user_id: manis

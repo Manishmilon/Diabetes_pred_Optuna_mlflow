@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/24eac358d0b643deabbb1cbeaa606827/artifacts
+end_time: 1762848156924
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 24eac358d0b643deabbb1cbeaa606827
+run_name: industrious-kite-574
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848156770
+status: 3
+tags: []
+user_id: manis

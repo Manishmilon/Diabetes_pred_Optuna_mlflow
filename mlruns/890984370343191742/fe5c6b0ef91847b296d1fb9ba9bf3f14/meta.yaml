@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/fe5c6b0ef91847b296d1fb9ba9bf3f14/artifacts
+end_time: 1762848398852
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: fe5c6b0ef91847b296d1fb9ba9bf3f14
+run_name: marvelous-mouse-439
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848398674
+status: 3
+tags: []
+user_id: manis

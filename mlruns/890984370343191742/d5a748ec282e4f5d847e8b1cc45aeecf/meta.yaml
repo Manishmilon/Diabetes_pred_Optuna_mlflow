@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/d5a748ec282e4f5d847e8b1cc45aeecf/artifacts
+end_time: 1762848399733
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: d5a748ec282e4f5d847e8b1cc45aeecf
+run_name: likeable-toad-852
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848399625
+status: 3
+tags: []
+user_id: manis

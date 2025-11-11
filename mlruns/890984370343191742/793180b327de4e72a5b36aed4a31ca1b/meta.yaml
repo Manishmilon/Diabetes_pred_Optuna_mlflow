@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/793180b327de4e72a5b36aed4a31ca1b/artifacts
+end_time: 1762847376544
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 793180b327de4e72a5b36aed4a31ca1b
+run_name: enchanting-hawk-528
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762847376380
+status: 3
+tags: []
+user_id: manis

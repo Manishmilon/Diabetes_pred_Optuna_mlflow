@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/aba6a4769aef47759d726fdd7c898e5f/artifacts
+end_time: 1762848981414
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: aba6a4769aef47759d726fdd7c898e5f
+run_name: delicate-ant-921
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848981252
+status: 3
+tags: []
+user_id: manis

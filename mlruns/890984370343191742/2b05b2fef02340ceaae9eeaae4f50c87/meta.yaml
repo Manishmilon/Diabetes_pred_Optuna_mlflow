@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/2b05b2fef02340ceaae9eeaae4f50c87/artifacts
+end_time: 1762847376360
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 2b05b2fef02340ceaae9eeaae4f50c87
+run_name: thundering-dove-305
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762847376210
+status: 3
+tags: []
+user_id: manis

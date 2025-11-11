@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/895090306947172801/ed4b10ad6bef41c4b6223dbfbf8e89bf/artifacts
+end_time: 1762846801121
+entry_point_name: ''
+experiment_id: '895090306947172801'
+lifecycle_stage: active
+run_id: ed4b10ad6bef41c4b6223dbfbf8e89bf
+run_name: funny-shrew-21
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762846787924
+status: 3
+tags: []
+user_id: manis

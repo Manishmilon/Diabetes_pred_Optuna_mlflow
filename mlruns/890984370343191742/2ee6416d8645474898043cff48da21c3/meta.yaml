@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/2ee6416d8645474898043cff48da21c3/artifacts
+end_time: 1762848982502
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 2ee6416d8645474898043cff48da21c3
+run_name: judicious-pug-342
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848982408
+status: 3
+tags: []
+user_id: manis

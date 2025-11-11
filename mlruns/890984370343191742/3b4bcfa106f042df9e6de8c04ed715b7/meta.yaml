@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/890984370343191742/3b4bcfa106f042df9e6de8c04ed715b7/artifacts
+end_time: 1762848157398
+entry_point_name: ''
+experiment_id: '890984370343191742'
+lifecycle_stage: active
+run_id: 3b4bcfa106f042df9e6de8c04ed715b7
+run_name: serious-ram-368
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762848157265
+status: 3
+tags: []
+user_id: manis

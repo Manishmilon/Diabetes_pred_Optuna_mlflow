@@ -1,0 +1,10 @@
+artifact_location: file:C:/MLops_projects/ML_ops_healthcare/mlruns/895090306947172801/models/m-c5ad452e26c24fb48ee53ab8f25768ff/artifacts
+creation_timestamp: 1762789969052
+experiment_id: '895090306947172801'
+last_updated_timestamp: 1762789980721
+model_id: m-c5ad452e26c24fb48ee53ab8f25768ff
+model_type: null
+name: model
+source_run_id: 27a9334be685495b884509fa769248ee
+status: 2
+status_message: null

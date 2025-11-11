@@ -1,0 +1,14 @@
+artifact_uri: file:C:/MLops_projects/ML_ops_healthcare/mlruns/895090306947172801/212e0f8ac5814bbd88b898192eabc325/artifacts
+end_time: 1762846831646
+entry_point_name: ''
+experiment_id: '895090306947172801'
+lifecycle_stage: active
+run_id: 212e0f8ac5814bbd88b898192eabc325
+run_name: gifted-loon-136
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762846827839
+status: 3
+tags: []
+user_id: manis
